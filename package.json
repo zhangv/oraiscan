@@ -9,7 +9,9 @@
     "prebuild": "tailwindcss -i ./src/style.css -o ./src/style.output.css",
     "build": "vite build",
     "preview": "vite preview",
-    "type-check": "vue-tsc --noEmit"
+    "type-check": "vue-tsc --noEmit",
+    "preinstall": "node scripts/postinstall-check.js",
+    "postinstall": "node scripts/postinstall-check.js"
   },
   "dependencies": {
     "@chenfengyuan/vue-countdown": "2",
